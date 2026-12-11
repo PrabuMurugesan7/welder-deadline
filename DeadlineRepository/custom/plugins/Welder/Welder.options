@@ -1,0 +1,55 @@
+[SceneFile]
+Type=filename
+Label=Scene File
+Index=0
+Default=
+Description=Shared Welder composition.
+
+[WriteNode]
+Type=string
+Label=Write Node
+Index=1
+Default=Write1
+Description=Write node name.
+
+[Threads]
+Type=integer
+Label=Threads
+Index=2
+Default=0
+Description=Zero uses application default.
+
+[CacheMB]
+Type=integer
+Label=Cache MB
+Index=3
+Default=0
+Description=Zero uses application default.
+
+[NoGPU]
+Type=boolean
+Label=Disable GPU
+Index=4
+Default=False
+Description=CPU only rendering.
+
+[ContinueOnError]
+Type=boolean
+Label=Continue On Error
+Index=5
+Default=False
+Description=Continue after frame errors; failed renders still return a nonzero exit code.
+
+[Scale]
+Type=string
+Label=Render Scale
+Index=6
+Default=1.0
+Description=1.0, 0.5 or 0.25.
+
+[Version]
+Type=string
+Label=Welder Version
+Index=7
+Default=
+Description=Required dotted version with a configured Welder render executable.

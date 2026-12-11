@@ -1,0 +1,35 @@
+[About]
+Type=label
+Label=About
+Category=About Plugin
+CategoryOrder=-1
+Index=0
+Default=Welder Plugin for Deadline
+Description=Not configurable.
+
+[RenderExecutable0_2_6]
+Type=multilinemultifilename
+Category=Welder Render Executables
+CategoryOrder=0
+CategoryIndex=0
+Label=Welder 0.2.6 Render Executable
+Default=
+Description=Path to the Welder 0.2.6 CLI. Enter alternative worker paths on separate lines.
+
+[RenderExecutable0_3_2]
+Type=multilinemultifilename
+Category=Welder Render Executables
+CategoryOrder=0
+CategoryIndex=1
+Label=Welder 0.3.2 Render Executable
+Default=
+Description=Path to the Welder 0.3.2 CLI. Enter alternative worker paths on separate lines.
+
+[RenderExecutable0_3_3]
+Type=multilinemultifilename
+Category=Welder Render Executables
+CategoryOrder=0
+CategoryIndex=2
+Label=Welder 0.3.3 Render Executable
+Default=
+Description=Path to the Welder 0.3.3 CLI. Enter alternative worker paths on separate lines.
